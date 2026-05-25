@@ -1,0 +1,100 @@
+$brown: #9a6b4a;
+$orange: #ff7700;
+
+@use 'bulma/sass' with (
+  $primary: $brown,
+  $link: $orange,
+  $footer-background-color: $brown,
+  $footer-padding: 1rem 1rem 1rem,
+  $navbar-breakpoint: 1200px
+);
+
+html,
+body {
+  background-color: var(--bulma-primary-soft);
+  min-height: 100%;
+}
+
+.input,
+.textarea,
+.select select {
+  border-color: var(--bulma-primary);
+  color: var(--bulma-primary);
+  background-color: transparent;
+}
+
+.input::placeholder {
+  color: color-mix(in srgb, var(--bulma-primary), transparent 40%);
+}
+
+.tag {
+  background-color: var(--bulma-primary);
+  color: var(--bulma-primary-soft);
+  border-color: var(--bulma-primary);
+}
+
+.button {
+  background-color: transparent;
+  border-color: var(--bulma-primary);
+  color: var(--bulma-primary);
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--bulma-primary);
+    color: var(--bulma-primary-soft);
+    border-color: var(--bulma-primary);
+  }
+
+  &:active {
+    background-color: var(--bulma-primary-bold);
+    border-color: var(--bulma-primary-bold);
+    color: var(--bulma-primary-soft);
+  }
+}
+
+.navbar-dropdown {
+  display: none;
+}
+
+.navbar-item.has-dropdown.is-active .navbar-dropdown {
+  display: block;
+}
+.box {
+  background-color: transparent;
+  border: 1px solid var(--bulma-primary);
+}
+
+.title {
+  color: var(--bulma-link);
+}
+
+.subtitle {
+  color: var(--bulma-primary);
+  font-weight: bold;
+}
+
+.table {
+  color: var(--bulma-primary);
+  background-color: transparent;
+  --stripe-color: var(--bulma-primary);
+
+  td {
+    font-weight: bold;
+  }
+}
+
+.table.is-striped tbody tr:nth-child(odd),
+.table.is-striped tbody tr:nth-child(odd) td {
+  background-color: transparent;
+  color: var(--bulma-primary);
+}
+
+.table.is-striped tbody tr:nth-child(even),
+.table.is-striped tbody tr:nth-child(even) td {
+  background-color: var(--bulma-primary);
+  color: var(--bulma-primary-soft);
+}
+
+.hero .navbar {
+  background-color: $brown;
+}

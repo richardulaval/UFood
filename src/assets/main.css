@@ -1,0 +1,111 @@
+.accent {
+  color: var(--bulma-link);
+}
+
+.align-dropdown-right {
+  left: auto;
+  right: 0;
+}
+
+.dropdown-content {
+  background-color: var(--bulma-primary-soft);
+  border: 1px solid var(--bulma-primary);
+  border-radius: 0.5rem;
+}
+
+.dropdown-item {
+  color: var(--bulma-primary);
+}
+
+/* Dropdown checkboxes: same style as FavoriteListPicker */
+.dropdown-content .dropdown-item:has(input[type='checkbox']) {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dropdown-content .dropdown-item input[type='checkbox'] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--bulma-primary-bold);
+  border-radius: 4px;
+  background-color: var(--bulma-primary-bold);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+  margin-right: 0;
+  flex-shrink: 0;
+}
+
+.dropdown-content .dropdown-item input[type='checkbox']:hover {
+  border: 2px solid var(--bulma-primary-link);
+  background-color: var(--bulma-primary);
+}
+
+.dropdown-content .dropdown-item input[type='checkbox']:checked {
+  background-color: var(--bulma-link);
+  border-color: var(--bulma-link);
+}
+
+.dropdown-content .dropdown-item input[type='checkbox']:checked::before {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  color: var(--bulma-primary-bold);
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.grid-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.grid-auto-item {
+  display: flex;
+}
+
+.grid-auto-item > a {
+  flex-grow: 1;
+}
+
+.card-auto {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+  background-color: transparent;
+  border: 1px solid var(--bulma-primary);
+}
+
+.card-auto-image {
+  width: 35%;
+  object-fit: cover;
+}
+
+.section.section-no-top {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.mapbox-directions-instructions {
+  max-height: 300px;
+  opacity: 1;
+  overflow: auto;
+  transition:
+    max-height 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.hide-directions-panel .mapbox-directions-instructions {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
